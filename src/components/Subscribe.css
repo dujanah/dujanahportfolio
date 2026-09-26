@@ -1,0 +1,15 @@
+.sub { text-align: center; padding-block: clamp(120px, 15vw, 220px) clamp(60px, 8vw, 110px); scroll-margin-top: var(--bar); }
+.sub-k { margin: 0 0 26px; color: var(--accent); }
+.sub-h {
+  margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(60px, 10.5vw, 176px);
+  line-height: 0.88; letter-spacing: -0.03em;
+}
+.sub-h em { font-style: italic; color: var(--accent); }
+.sub-lede { margin: 28px auto 0; max-width: 46ch; color: var(--muted); font-size: clamp(17px, 1.4vw, 20px); }
+.sub-mail {
+  margin: 34px 0 0; font-family: var(--serif); font-size: clamp(26px, 4.6vw, 72px); line-height: 1.1;
+  letter-spacing: -0.02em; overflow-wrap: anywhere;
+}
+.sub-mail span { border-bottom: 2px solid var(--accent); user-select: all; }
+.sub-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 36px; }
+.sub-msg { min-height: 1.4em; margin: 18px 0 0; color: var(--accent); font-size: 10.5px; }

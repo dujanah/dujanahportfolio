@@ -1,0 +1,37 @@
+.portrait { position: relative; margin: 0; width: 100%; aspect-ratio: 4 / 5; max-width: 100%; }
+.portrait img {
+  width: 100%; height: 100%; object-fit: contain; object-position: bottom center;
+  filter: drop-shadow(0 30px 40px rgba(0, 0, 0, 0.18));
+}
+.portrait.has-img.drag { outline: 2px dashed var(--accent); outline-offset: 6px; }
+
+.ph {
+  position: absolute; inset: 0; width: 100%; padding: 0; cursor: pointer; overflow: hidden;
+  display: flex; align-items: flex-end; justify-content: center;
+  color: var(--ink); background: linear-gradient(to bottom, transparent 30%, color-mix(in srgb, var(--ink) 7%, transparent));
+  border: 1.5px dashed color-mix(in srgb, var(--ink) 34%, transparent);
+  border-radius: 50% 50% 6px 6px / 34% 34% 6px 6px;
+  transition: border-color 0.3s, background 0.3s;
+}
+.ph:hover, .ph.drag { border-color: var(--accent); }
+.ph.drag { background: color-mix(in srgb, var(--accent) 14%, transparent); }
+.ph-sil { position: absolute; left: 8%; right: 8%; bottom: 0; width: 84%; height: 88%; }
+.ph-sil ellipse, .ph-sil path { fill: var(--ink); opacity: 0.08; }
+.ph-copy { position: relative; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 0 12% 13%; text-align: center; }
+.ph-t { font-family: var(--serif); font-style: italic; font-size: clamp(24px, 2.3vw, 36px); line-height: 1; }
+.ph-s { color: var(--accent); font-size: 10.5px; }
+.ph-h { font-size: 13px; line-height: 1.4; color: var(--muted); max-width: 28ch; }
+.ph-note { position: absolute; left: 0; right: 0; bottom: -2.4em; font-size: 12.5px; color: var(--muted); text-align: center; }
+
+/* Always visible, so you can always swap the photo. */
+.pt-actions {
+  position: absolute; right: 8px; top: 8px; z-index: 5; display: flex; gap: 6px;
+  opacity: 0.85; transition: opacity 0.3s;
+}
+.portrait:hover .pt-actions, .portrait:focus-within .pt-actions { opacity: 1; }
+.pt-actions button {
+  font-family: var(--sans); font-size: 10.5px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase;
+  padding: 7px 12px 6px; border-radius: 999px; border: 1px solid var(--ink);
+  background: var(--bg); color: var(--ink); cursor: pointer;
+}
+.pt-actions button:hover { background: var(--ink); color: var(--bg); }
