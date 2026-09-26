@@ -16,7 +16,7 @@ export function EditionPicker({ edition, onEdition, compact = false }: Props) {
           Cover edition · <em>{current?.label}</em>
         </span>
       )}
-      <div className="picker-sw">
+      {/* <div className="picker-sw">
         {editions.map((e) => (
           <button
             key={e.id}
@@ -33,7 +33,7 @@ export function EditionPicker({ edition, onEdition, compact = false }: Props) {
             }}
           />
         ))}
-      </div>
+      </div> */}
     </div>
   );
 }

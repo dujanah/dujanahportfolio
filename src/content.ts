@@ -33,8 +33,8 @@ export type CoverLine = { kicker: string; head: string; italic: string; deck: st
 
 export const coverLines: { left: CoverLine[]; right: CoverLine[] } = {
   left: [
-    { kicker: 'The Co-op', head: 'Two days to', italic: 'five hours', deck: 'The Python script behind a speed-up at CIBC', target: 'career' },
-    { kicker: 'Open Source', head: 'Inside', italic: 'Apache Superset', deck: 'Fixing an open issue in a very large codebase', target: 'in-progress' },
+    { kicker: 'The Co-op', head: 'Automation', italic: 'at its finest', deck: 'The Python script speed-up at CIBC', target: 'career' },
+    { kicker: 'Open Source (In progress)', head: 'Inside', italic: 'Apache Superset', deck: 'Fixing an open issue in a very large codebase', target: 'in-progress' },
     { kicker: 'Full-Stack', head: 'TickTock &', italic: 'Web Gallery', deck: 'Two finished apps, 23+ REST endpoints', target: 'completed' },
   ],
   right: [
@@ -60,11 +60,11 @@ export const sections = [
 export const sectionNo = (id: string) => String(sections.findIndex((s) => s.id === id) + 1).padStart(2, '0');
 
 export const letter = {
-  quote: 'A data process that took up to two days now runs in five hours.',
-  quoteCredit: 'CIBC, 2025',
+  quote: 'Graduation is rapidly approaching. What\'s next in store?',
+  quoteCredit: 'UOFT, MAY 2027',
   paragraphs: [
     "Welcome to the first issue. I'm Dujanah Zayn, a fourth-year Computer Science student at the University of Toronto in the Software Engineering stream, graduating in May 2027.",
-    "As an application developer co-op at CIBC, I automated a team-wide data process with a Python script and took its runtime from up to two days down to five hours. I've built full-stack apps with React, Node.js and PostgreSQL, and right now I'm contributing to Apache Superset, an open-source data visualization platform.",
+    "As an application developer co-op at CIBC, I automated a team-wide data process with a Python script and cut its runtime by 50%. I've built full-stack apps with React, Node.js and PostgreSQL, and right now I'm contributing to Apache Superset, an open-source data visualization platform within a group.",
     'Before that, I spent two and a half years teaching math to more than 50 students, one on one. It taught me to adapt an explanation to the person in front of me.',
     "This issue collects my projects, my experience and what I do away from the keyboard. I'm looking for new-grad software engineering roles for 2027, so if something here catches your eye, the last page has my details.",
   ],
@@ -128,24 +128,24 @@ export const looks: Look[] = [
     no: '02',
     state: 'complete',
     initial: 'W',
-    title: 'Web Gallery',
-    deck: 'Full-stack, and fully solo',
-    when: 'Oct 2024',
+    title: 'Marketing Campaign',
+    deck: 'Bangladeshi Students Association',
+    when: 'Dec 2025',
     status: 'Complete',
     credits: 'Solo project',
-    body: 'A full-stack web application built with Node.js, Express and NeDB, with secure authentication and a REST API for upload, storage and retrieval.',
-    materials: ['Node.js', 'Express', 'NeDB'],
-    stat: { value: '8', label: 'REST API endpoints' },
+    body: 'Personally carried out a 1-week long campaign on social media to raise funds for climate change in Bangladesh.',
+    materials: ['Initiative', 'Leadership', 'Community', 'Social Media'],
+    stat: { value: '$250', label: 'fundraised' },
   },
 ];
 
 export const numbers = [
-  { to: 5, suffix: ' hrs', label: 'A team-wide data process, down from up to two days', source: 'CIBC' },
-  { to: 20, suffix: '+', label: 'Tables under automated validation', source: 'CIBC' },
+  { to: 5, suffix: ' hrs', label: 'A team-wide data process, transformed by a script from up to two days', source: 'CIBC' },
+  { to: 6, suffix: '+', label: 'Years in programming', source: 'Personal' },
   { to: 15, suffix: '+', label: 'REST API endpoints designed and built', source: 'TickTock' },
   { to: 200, suffix: '%', label: 'Growth in social media engagement in one week', source: "Bangladeshi Students' Association" },
   { to: 50, suffix: '+', label: 'Students taught math one on one', source: 'Mathnasium' },
-  { to: 3, suffix: '+', label: 'Issues resolved across two validation frameworks', source: 'CIBC' },
+  { to: 250, suffix: '$', label: 'Fundraised in 1 week', source: 'UTSC' },
 ];
 
 export const career = [
@@ -216,5 +216,6 @@ export const offDuty = [
   { title: 'Nature', text: 'Parks, trails and anywhere green. I spend time outdoors whenever I get the chance.' },
   { title: 'Recipe experiments', text: 'I try new recipes and keep experimenting until something works.' },
   { title: 'Technical puzzles', text: 'The harder the puzzle, the more satisfying it is to solve.' },
-  { title: 'Trying new things', text: "I say yes to things I haven't done before." },
+  { title: 'Trying new things', text: "I'm always exploring new concepts and activities'." },
+  { title: 'Reading', text: "My favorite book is Gone Girl." },
 ];

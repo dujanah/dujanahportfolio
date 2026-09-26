@@ -117,12 +117,12 @@ export function Portrait() {
       <figure className={`portrait has-img${drag ? ' drag' : ''}`} {...dropProps}>
         <img src={src} alt="Portrait of Dujanah Zayn" />
         <div className="pt-actions">
-          <button type="button" onClick={openPicker}>Change photo</button>
-          {preview && (
+          {/* <button type="button" onClick={openPicker}>Change photo</button> */}
+          {/* {preview && (
             <button type="button" onClick={clearPreview}>
               {fileOk ? 'Use my file' : 'Remove'}
             </button>
-          )}
+          )} */}
         </div>
         {note && <figcaption className="ph-note">{note}</figcaption>}
         {fileInput}

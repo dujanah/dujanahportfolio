@@ -45,11 +45,11 @@ export function TheEdit() {
     <section id="edit" className="sec wrap" aria-labelledby="h-edit">
       <SectionHead
         id="edit"
-        label="The Edit"
+        label="The Skills"
         headingId="h-edit"
         title={
           <>
-            {total} essentials, <em>edited</em>
+            {total} skills, <em>edited</em>
           </>
         }
         deck="The toolkit, from languages to cloud. Pick a department to narrow the edit."

@@ -40,7 +40,7 @@ projects ("looks"), numbers, career, skills, education and hobbies.
 | Ticker | Speeds up with scroll velocity and follows scroll direction |
 | By the Numbers | Figures count up as they arrive |
 | Career Moves | Accordion with a colour sweep on hover |
-| The Edit | Skill departments with a sliding underline |
+| The Skills | Skill departments with a sliding underline |
 | Everywhere | Custom cursor with labels, reading progress bar, film grain |
 
 Everything respects `prefers-reduced-motion`. Dark-mode visitors start on

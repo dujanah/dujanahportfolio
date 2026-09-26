@@ -8,11 +8,11 @@ export function Footer() {
       <div className="wrap foot-cols">
         <p>
           <b className="kicker">Colophon</b>
-          Set in Bodoni Moda and Jost. Built with React, TypeScript and Vite, with hand-built scroll and motion hooks and the View Transitions API.
+          Built with React, TypeScript and Vite, with hand-built scroll and motion hooks and the View Transitions API. Prompt engineered.
         </p>
         <p>
           <b className="kicker">Credits</b>
-          Written and built by {person.name}.
+          {person.name}.
         </p>
         <p>
           <b className="kicker">This issue</b>
