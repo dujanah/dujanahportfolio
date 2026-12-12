@@ -1,0 +1,25 @@
+title: Dujanah Zayn
+description: Computer Science student at the University of Toronto, interested in security and software engineering.
+
+# Your site lives at https://dujanah.github.io/dujanahportfolio, so baseurl is the repo name.
+# If you ever move it to a repository named dujanah.github.io, change this to "".
+baseurl: "/dujanahportfolio"
+
+# Used by the Write page to open GitHub's editor in the right place.
+# github_branch must match your repository's main branch name (check the branch dropdown on GitHub).
+github_repo: "dujanah/dujanahportfolio"
+github_branch: "main"
+
+timezone: America/Toronto
+permalink: /articles/:year/:title/
+markdown: kramdown
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md

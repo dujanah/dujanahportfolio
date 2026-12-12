@@ -1,0 +1,30 @@
+---
+layout: default
+title: Writing
+description: Articles by Dujanah Zayn on security and software.
+---
+<section class="band page-head">
+  <div class="wrap narrow">
+    <span class="label">Writing</span>
+    <h1>Writing</h1>
+    <p>Notes on security and software, mostly things I'm learning.</p>
+  </div>
+</section>
+
+<section class="band" style="padding-top: 8px">
+  <div class="wrap narrow">
+    {% if site.posts.size > 0 %}
+    <ul class="post-list">
+      {% for post in site.posts %}
+      <li class="post-item">
+        <span class="post-date">{{ post.date | date: "%B %-d, %Y" }}</span>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+        {% if post.description %}<p>{{ post.description }}</p>{% else %}<p>{{ post.excerpt | strip_html | strip_newlines | truncate: 180 }}</p>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p class="empty">Nothing here yet. Check back soon.</p>
+    {% endif %}
+  </div>
+</section>

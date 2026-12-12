@@ -1,0 +1,84 @@
+---
+layout: default
+title: Write an article
+noindex: true
+sitemap: false
+---
+<section class="band">
+  <div class="wrap narrow">
+    <span class="label">Just for you</span>
+    <h1 class="post-title">Write an article</h1>
+    <p>Type a title and press the button. GitHub opens with a new article file already named and set up. Write it there, then press <strong>Commit changes</strong>. It shows up on the site about a minute later.</p>
+
+    <form class="write-form" id="new-post">
+      <label>Title
+        <input id="title" name="title" required placeholder="What I learned building a TLS client">
+      </label>
+      <label>One-line description (optional)
+        <input id="desc" name="desc" placeholder="Shown under the title in the article list">
+      </label>
+      <button class="btn primary" type="submit">Open in GitHub</button>
+    </form>
+
+    <p class="note">Only you can publish, because only you can commit to your repository. Anyone else who finds this page can't change anything.</p>
+
+    <details class="cheats">
+      <summary>Markdown cheat sheet</summary>
+<pre>## A heading
+### A smaller heading
+
+Normal paragraph. **Bold**, *italic*, `code`.
+
+- a bullet
+- another bullet
+
+1. a numbered step
+2. another step
+
+[a link](https://example.com)
+
+> a quote
+
+```
+a block of code
+```
+
+![what the picture shows]({{ site.baseurl }}/assets/images/my-picture.jpg)</pre>
+      <p>For pictures, upload them first: in your repository open <strong>assets/images</strong>, then <strong>Add file → Upload files</strong>. Then use the image line above with your file name.</p>
+    </details>
+  </div>
+</section>
+
+<script>
+  (function () {
+    var repo = "{{ site.github_repo }}";
+    var branch = "{{ site.github_branch }}";
+    var form = document.getElementById("new-post");
+
+    function pad(n) { return (n < 10 ? "0" : "") + n; }
+    function slugify(text) {
+      return text.toLowerCase()
+        .normalize("NFKD").replace(/[̀-ͯ]/g, "")
+        .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "")
+        .slice(0, 60) || "article";
+    }
+    function yamlString(text) { return '"' + text.replace(/\\/g, "\\\\").replace(/"/g, '\\"') + '"'; }
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var title = document.getElementById("title").value.trim();
+      var desc = document.getElementById("desc").value.trim();
+      if (!title) return;
+      var d = new Date();
+      var date = d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+      var filename = date + "-" + slugify(title) + ".md";
+      var header = "---\ntitle: " + yamlString(title) + "\n" +
+        (desc ? "description: " + yamlString(desc) + "\n" : "") +
+        "---\n\nStart writing here.\n";
+      var url = "https://github.com/" + repo + "/new/" + branch + "/_posts" +
+        "?filename=" + encodeURIComponent(filename) +
+        "&value=" + encodeURIComponent(header);
+      window.location.href = url;
+    });
+  })();
+</script>
