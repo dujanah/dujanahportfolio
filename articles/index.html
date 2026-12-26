@@ -16,7 +16,7 @@ description: Articles by Dujanah Zayn on security and software.
     {% if site.posts.size > 0 %}
     <ul class="post-list">
       {% for post in site.posts %}
-      <li class="post-item">
+      <li class="post-item" data-reveal>
         <span class="post-date">{{ post.date | date: "%B %-d, %Y" }}</span>
         <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
         {% if post.description %}<p>{{ post.description }}</p>{% else %}<p>{{ post.excerpt | strip_html | strip_newlines | truncate: 180 }}</p>{% endif %}

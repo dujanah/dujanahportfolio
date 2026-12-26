@@ -8,18 +8,21 @@
   {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
   <link rel="preload" href="{{ '/assets/fonts/dmsans.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="{{ '/assets/js/site.js' | relative_url }}" defer onerror="document.documentElement.classList.remove('js')"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="topbar">
+    <span class="progress" aria-hidden="true"></span>
     <div class="wrap">
       <a class="brand" href="{{ '/' | relative_url }}">Dujanah Zayn</a>
       <nav aria-label="Main">
         <ul>
           <li><a href="{{ '/#experience' | relative_url }}">Experience</a></li>
           <li><a href="{{ '/#projects' | relative_url }}">Projects</a></li>
-          <li><a href="{{ '/articles/' | relative_url }}">Writing</a></li>
+          <li><a href="{{ '/articles/' | relative_url }}"{% if page.url contains '/articles/' %} aria-current="page"{% endif %}>Writing</a></li>
           <li><a href="{{ '/#contact' | relative_url }}">Contact</a></li>
         </ul>
       </nav>
